@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demo-four-tools"
+version = "0.0.1"
+description = "Demo project showing projdoc, source-navigator, runbook-tool, and reposkel working together"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Demo Author", email = "demo@example.com"}]
+keywords = ["demo", "projdoc", "source-navigator", "runbook-tool", "reposkel"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+demo = "demo_four_tools.calculator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["demo_four_tools*"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

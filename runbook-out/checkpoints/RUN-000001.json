@@ -1,0 +1,48 @@
+{
+  "run": "RUN-000001",
+  "status": "complete",
+  "started_at": "2026-12-16T03:47:58Z",
+  "complete": true,
+  "warnings": [],
+  "logs": [
+    {
+      "path": "pytest.log",
+      "sha256": "ca996134af7c8ce7ed728b3fc5922c9e82c4add5cae159cc2a6da9397dc609b4",
+      "size": 99,
+      "format": "text",
+      "diagnostics": 0,
+      "status": "parsed"
+    }
+  ],
+  "diagnostic_count": 0,
+  "by_severity": {},
+  "finding_count": 0,
+  "build_status": {
+    "status": "UNKNOWN",
+    "certainty": "uncertain",
+    "evidence": [],
+    "note": "Tidak ada penanda sukses/gagal maupun exit code pada log yang dibaca."
+  },
+  "test_stats": {
+    "total": 14,
+    "failed": 0,
+    "skipped": 0
+  },
+  "seen": [],
+  "discovery": {
+    "runbook_md": false,
+    "database": false,
+    "backups": 0
+  },
+  "recovered": null,
+  "redactions": 0,
+  "new": [],
+  "existing": [],
+  "reopened": [],
+  "moved": [],
+  "changed": [],
+  "resolved_candidate": [],
+  "completed": [],
+  "obsolete": [],
+  "unverified": []
+}
