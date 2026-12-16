@@ -6,16 +6,16 @@ This repository demonstrates how **projdoc**, **source-navigator**, **runbook-to
 
 | Tool | Purpose | CI Job |
 |------|---------|--------|
-| **[projdoc](https://github.com/<OWNER>/projdoc)** | Generate `STRUCTURE.md` — a compact repo map for AI context | `projdoc` |
-| **[source-navigator](https://github.com/<OWNER>/source-navigator)** | Add two-way navigation comments to Kotlin sources | `source-navigator` (if Kotlin files exist) |
-| **[runbook-tool](https://github.com/<OWNER>/runbook-tool)** | Turn build/test logs into structured fix plans (`ai-task.md`) | `runbook` |
-| **[reposkel](https://github.com/<OWNER>/reposkel)** | Generated this repo's skeleton with `TODO(AI)` markers | (meta) |
+| **[projdoc](https://github.com/hemat-token/projdoc)** | Generate `STRUCTURE.md` — a compact repo map for AI context | `projdoc` |
+| **[source-navigator](https://github.com/hemat-token/source-navigator)** | Add two-way navigation comments to Kotlin sources | `source-navigator` (if Kotlin files exist) |
+| **[runbook-tool](https://github.com/hemat-token/runbook-tool)** | Turn build/test logs into structured fix plans (`ai-task.md`) | `runbook` |
+| **[reposkel](https://github.com/hemat-token/reposkel)** | Generated this repo's skeleton with `TODO(AI)` markers | (meta) |
 
 ## Quick Start
 
 ```bash
 # Clone and install
-git clone https://github.com/<OWNER>/demo-four-tools
+git clone https://github.com/hemat-token/demo-four-tools
 cd demo-four-tools
 pip install -e ".[dev]"
 
