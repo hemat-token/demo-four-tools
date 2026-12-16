@@ -1,7 +1,6 @@
 """Tests for calculator module."""
 
-import pytest
-from demo_four_tools.calculator import add, multiply, Calculator
+from demo_four_tools.calculator import Calculator, add, multiply
 
 
 class TestAdd:

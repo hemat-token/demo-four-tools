@@ -33,6 +33,7 @@ include = ["demo_four_tools*"]
 [tool.ruff]
 line-length = 100
 src = ["src", "tests"]
+ignore = ["EXE002"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

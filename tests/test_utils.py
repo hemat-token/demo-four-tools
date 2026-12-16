@@ -1,6 +1,6 @@
 """Tests for utils module."""
 
-from demo_four_tools.utils import greet, format_result, is_even
+from demo_four_tools.utils import format_result, greet, is_even
 
 
 def test_greet():

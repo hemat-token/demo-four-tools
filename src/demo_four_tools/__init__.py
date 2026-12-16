@@ -1,7 +1,7 @@
 """Demo Four Tools — a showcase of projdoc, source-navigator, runbook-tool, and reposkel."""
 
-from .calculator import add, multiply, Calculator
-from .utils import greet, format_result
+from .calculator import Calculator, add, multiply
+from .utils import format_result, greet
 
-__all__ = ["add", "multiply", "Calculator", "greet", "format_result"]
+__all__ = ["Calculator", "add", "format_result", "greet", "multiply"]
 __version__ = "0.1.0"
